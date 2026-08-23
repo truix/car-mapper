@@ -1,0 +1,44 @@
+# --- publish-safe block (generated 2026-08-23) ---
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+credentials*
+secrets*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Project-specific
+captures/
+*.log
+*.asc
+*.blf
+
+# virtualenvs, any name
+.venv*/
+venv*/
+env*/
